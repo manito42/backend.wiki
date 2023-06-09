@@ -166,3 +166,6 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 - 중복되는 코드를 방지하기 위해서 db 쿼리에 사용되는 `select`, `where` 등을 처리하는 부분은 `queries`에 저장됩니다.
 ### modules
 - `modules` 에는 이외의 모듈이 위치합니다. `/auth` `/search` `/home` 과 같이 models 들을 활용하지만 외부 API 에 등록된 경우에도 이와 같이 `modules` 에서 별도로 관리합니다.
+
+## 변경
+- created at : 2023-06-09 (sungjpar)
