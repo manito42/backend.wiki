@@ -80,7 +80,7 @@ https://www.erdcloud.com/d/L8n7bayanfnsxNkmm
   ReservationStatus {
     REQUEST = 'REQUEST',
     ACCEPT = 'ACCEPT',
-    REJECT = 'REJECT',
+    PENDING = 'PENDING',
     CANCEL = 'CANCEL',
     COMPLETE = 'COMPLETE',
   }
@@ -110,12 +110,10 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 ## AWS
 ### 초기 구조
 ```
-- ELB --- EC2 
-      │      ├── RDS
-      └── EC2
+- ELB --- EC2  ─── RDS
 ```
 ### 이후 목표
-- 무중단 배포가 가능한 구조의 서버구조를 구축할 것입니다.
+- 무중단 배포가 가능한 구조의 서버구조를 구축.
 - 이후 이미지 서버도 함께 추가될 예정에 있습니다. (프로필 사진 저장, `profile` 자기 소개 글..)
 
 # 프로젝트 디렉토리 구조
@@ -169,3 +167,4 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 
 ## 변경
 - created at : 2023-06-09 (sungjpar)
+- updated at : 2023-06-09 (sungjpar) | reservation #7 에서 수정된 사항 반영
