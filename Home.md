@@ -108,13 +108,22 @@ Swagger UI 를 통해서 확인해보세요.
 https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 
 ## AWS
-### 초기 구조
-```
-- ELB --- EC2  ─── RDS
-```
-### 이후 목표
-- 무중단 배포가 가능한 구조의 서버구조를 구축.
-- 이후 이미지 서버도 함께 추가될 예정에 있습니다. (프로필 사진 저장, `profile` 자기 소개 글..)
+### Architecture
+![aws](https://github.com/manito42/backend/assets/81505228/9a99cb82-76a7-4163-9fcd-55d254ce5c3a)
+### VPC
+- 개발용 VPC, 배포용 VPC 구분되어있습니다.
+- 개발용 VPC 에서는 NAT 인스턴스를 직접 구축하여 사용하는 것 외에 다른 것은 없음 (비용 절감을 위함입니다.)
+- 주요 인스턴스들은 Private subnet 에 존재합니다. 따라서 외부에서 SSH 접속 등을 위해서는 Bastion host 를 거쳐 접속해야합니다.
+### CI/CD
+- Github action + CodeDeploy + S3 Bucket 사용 중입니다.
+- 배포 과정은 대략 아래와 같습니다.
+- Github action -> S3 Upload -> CodeDeploy -> Blue/Green Deploying..
+### RDS
+- 현재는 RDS 하나만 사용하고 있습니다.(Replication 이나 추가 RDS 인스턴스는 존재하지 않습니다.)
+### ALB
+- HTTPS -> HTTP 및 Auto Scaling / 안정성 / CD 을 위해서 ALB를 사용하고 있습니다.
+### EFS
+- API 서버의 로그 영속적 저장을 위해 EFS 를 마운트하여 사용하고 있습니다.
 
 # 프로젝트 디렉토리 구조
 ## NestJS
@@ -164,7 +173,3 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 - 중복되는 코드를 방지하기 위해서 db 쿼리에 사용되는 `select`, `where` 등을 처리하는 부분은 `queries`에 저장됩니다.
 ### modules
 - `modules` 에는 이외의 모듈이 위치합니다. `/auth` `/search` `/home` 과 같이 models 들을 활용하지만 외부 API 에 등록된 경우에도 이와 같이 `modules` 에서 별도로 관리합니다.
-
-## 변경
-- created at : 2023-06-09 (sungjpar)
-- updated at : 2023-06-09 (sungjpar) | reservation #7 에서 수정된 사항 반영
