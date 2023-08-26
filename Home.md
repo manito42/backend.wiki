@@ -75,14 +75,15 @@ https://www.erdcloud.com/d/L8n7bayanfnsxNkmm
 #### reservations
 - 멘토링 신청/성사에 활용되는 테이블입니다.
 - 멘티는 멘토의 프로필을 통해서 멘토링을 신청할 수 있습니다.
-- 멘토링은 시간 제약이 따로 없으며, 신청 - 승낙/거절 - 완료/취소 상태로 표현됩니다. 이는 `status` 로 표현됩니다.
+- 멘토링은 시간 제약이 따로 없습니다.
+
   ``` Javascript
   ReservationStatus {
-    REQUEST = 'REQUEST',
-    ACCEPT = 'ACCEPT',
-    PENDING = 'PENDING',
-    CANCEL = 'CANCEL',
-    COMPLETE = 'COMPLETE',
+    REQUEST = 'REQUEST', //멘티의 신청상태
+    ACCEPT = 'ACCEPT', //멘토의 수락상태
+    CANCEL = 'CANCEL', //멘토의 거절, 멘티의 신청취소, 
+    MENTEE_FEEDBACK = 'MENTEE_FEEDBACK', //멘티가 피드백을 남긴 상태
+    DONE = 'DONE' //멘토가 피드백남기고 멘토링이 끝난 상태
   }
    ```
 - 멘토링 예약시에 요청 메시지를 전달할 수 있으며 이는 `request_message` 에 긴 텍스트로 저장됩니다.
