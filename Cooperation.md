@@ -20,10 +20,10 @@
 
 ### 1. Develop merge
 
-1. Fork한 Repository에서 Organization Repository에 Fork Repository의 Pull Request 생성
+1. Fork한 Repository에서 Organization Repository에 Fork Repository의 Pull Request 생성  
 ![스크린샷 2023-08-29 01 11 17](https://github.com/manito42/backend/assets/76278794/703fb553-00f7-47ee-9c45-b22c48960dcc)
 
-2. 풀리퀘스트 세팅
+2. 풀리퀘스트 세팅  
 ![스크린샷 2023-08-29 01 13 46](https://github.com/manito42/backend/assets/76278794/571eb498-fec1-45ea-bcd8-49bd9d4f60ef)
 
 3. 코드 리뷰
