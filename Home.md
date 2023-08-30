@@ -110,7 +110,7 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 
 ## AWS
 ### Architecture
-![aws](https://github.com/manito42/backend/assets/81505228/9a99cb82-76a7-4163-9fcd-55d254ce5c3a)
+![aws](https://github.com/manito42/backend/assets/81505228/0832eee1-9384-4698-959f-1aa4ffdd9a47)
 ### VPC
 - 개발용 VPC, 배포용 VPC 구분되어있습니다.
 - 개발용 VPC 에서는 NAT 인스턴스를 직접 구축하여 사용하는 것 외에 다른 것은 없음 (비용 절감을 위함입니다.)
