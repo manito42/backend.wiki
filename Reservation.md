@@ -12,4 +12,4 @@
 - [Reservation 관련 논의 #94](https://github.com/orgs/manito42/discussions/94)
 - [[Fix] Reservation 프로세스에 CHECKED 추가 #66](https://github.com/manito42/backend/issues/66)
 
-![image](https://github.com/manito42/backend/assets/76278794/2b5c169c-3f10-4861-a840-ec5765297cfd)
+![image](https://github.com/manito42/backend/assets/76278794/657c5b3e-6c1f-4973-b0be-13135360993c)
