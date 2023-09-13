@@ -120,7 +120,7 @@ https://app.swaggerhub.com/apis/JuneParkCode/Manito42/1.0.0
 - 배포 과정은 대략 아래와 같습니다.
 - Github action -> S3 Upload -> CodeDeploy -> Blue/Green Deploying..
 ### RDS
-- [관련 Documentation](https://github.com/manito42/backend/issues/19)
+- [관련 Documentation](https://github.com/manito42/backend/discussions/81)
 - 현재는 RDS 하나만 사용하고 있습니다.(Replication 이나 추가 RDS 인스턴스는 존재하지 않습니다.)
 
 ### ALB
