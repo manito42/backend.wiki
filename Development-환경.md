@@ -23,7 +23,7 @@
 대부분의 경우, code deploy단에서 멈추는 경우가 다반사인데, 09-18일자로 발생한 배포이슈는 다음과 같습니다.
 
 1. bastion host(Nat Instance)가 껐다켜짐
-2. [NAT 인스턴스 생성하가ㅣ](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_NAT_Instance.html)에서 설정한 iptable이 초기화
+2. [NAT 인스턴스 생성하기](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_NAT_Instance.html)에서 설정한 iptable이 초기화
 3. private subnet 인스턴스들이 NAT 인스턴스에 정상적으로 연결되었음에도, 외부로 향하는 트래픽을 NAT 인스턴스가 정상적으로 라우팅해주지 못함.
 
 2번의 공식문서대로 NAT 인스턴스를 생성하실 수 있습니다.
