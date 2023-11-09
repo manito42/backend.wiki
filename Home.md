@@ -106,7 +106,7 @@ manito 42의 API-SERVER 는 아래 제공된 명세를 기반으로 작성되어
 
 Swagger UI 를 통해서 확인해보세요.
 
-https://github.com/manito42/api-docs
+https://manito42.github.io/api-docs/
 
 ## AWS
 ### Architecture
